@@ -1,4 +1,13 @@
-Dump all values set by mulle-bashfunctions:
+## Figure out if the script is sourced or executed
+
+``` bash
+if [ -z "${MULLE_EXECUTABLE}" ]
+then
+   printf "sourced\n"
+fi
+```
+
+## Dump all values set by mulle-bashfunctions:
 
 ``` bash
 #! /usr/bin/env mulle-bash
