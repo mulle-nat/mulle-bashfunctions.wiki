@@ -28,7 +28,7 @@ all_envs=`printenv`
        .continue
     fi    
     case "${key}" in 
-       MULLE_*)
+       C_*|MULLE_*)
           printf "%s\n" "${variable}"
        ;;
     esac
