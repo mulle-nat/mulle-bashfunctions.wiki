@@ -1,9 +1,11 @@
 ## Figure out if the script is sourced or executed
 
+Assuming your script is called "config.sh":
+
 ``` bash
-if [ -z "${MULLE_EXECUTABLE}" ]
+if [ "${MULLE_EXECUTABLE##*/}" = "config.sh" ]
 then
-   printf "sourced\n"
+   printf "executed\n"
 fi
 ```
 
